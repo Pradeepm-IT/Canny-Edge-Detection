@@ -1,6 +1,6 @@
 # canny-edge-detection
-Name:Pradeep.M
-Reg No:212225220071
+# Name:Pradeep.M
+# Reg No:212225220071
 # aim:
 to detect the image cannay edge
 # objective
